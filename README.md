@@ -93,7 +93,6 @@ Abre `http://localhost:3000`. Necesitas MongoDB en ejecución (`mongod` o el ser
 ## 📝 Notas
 
 - No hay autenticación: cualquiera con acceso a la URL puede editar el catálogo.
-- Existe una ruta `GET /mangas/:nombre/edit` que renderiza una vista `editManga` no incluida; la edición real se hace desde el modal de `mangas.ejs`.
 - El repositorio incluye `node_modules`; puedes usar `npm ci` para respetar el `package-lock.json`.
 
 ---
